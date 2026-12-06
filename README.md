@@ -12,6 +12,7 @@
 - **Datos & Infraestructura:** MySQL, Apache Kafka, Docker, Nginx, GitHub Actions
 
 ## 🚀 Proyectos Destacados
+- **[Wild & Tame TCG](https://wild-and-tame.vercel.app)** — Juego de cartas coleccionables (TCG) online en tiempo real con salas PvP privadas (código de 4 letras), sincronización autoritativa por host, deckbuilder de 40 cartas e IA (React + Vite + TypeScript + Tailwind CSS + Supabase Realtime). *(Demo en vivo · Código fuente privado).*
 - **[BullyCars](https://github.com/Kaemeele/BullyCars)** — Plataforma integral de estética automotriz y taller (React + Node/Express + Gemini AI + 10 microservicios Spring Boot).
 - **[android-car-launcher](https://github.com/Kaemeele/android-car-launcher)** — Launcher automotriz nativo para Android en Kotlin + Jetpack Compose.
 - **[HuertoHogar](https://github.com/Kaemeele/HuertoHogar)** — Tienda online Full-Stack con React, Vite, Express y Spring Boot.
