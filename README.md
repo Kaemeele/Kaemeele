@@ -17,7 +17,7 @@ Desarrollador **Full-Stack** en formación en **Duoc UC** y constructor de soluc
 
 ## 🚀 Proyectos Destacados
 
-- **[BullyCars](https://github.com/Kaemeele/BullyCars)** — Plataforma integral de estética automotriz y taller (React, TypeScript, Node/Express, Gemini AI y 10 microservicios Spring Boot).
+- **[BullyCars](https://github.com/Kaemeele/BullyCars)** — Plataforma integral de estética automotriz y taller (React, TypeScript, Node/Express y 10 microservicios Spring Boot).
 - **[HuertoHogar](https://github.com/Kaemeele/HuertoHogar)** — Tienda online Full-Stack de productos orgánicos con React, Vite, Express y Spring Boot.
 - **[android-car-launcher](https://github.com/Kaemeele/android-car-launcher)** — Launcher automotriz nativo para Android desarrollado en Kotlin.
 - **[PokemonGoFullStack](https://github.com/Kaemeele/PokemonGoFullStack)** — Aplicación Full-Stack con API REST en Spring Boot (JWT) y frontend en React.
