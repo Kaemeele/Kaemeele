@@ -7,7 +7,7 @@
 
 ## 🛠️ Stack Principal
 - **Frontend:** React, TypeScript, Vite, Tailwind CSS
-- **Backend & Microservicios:** Java, Spring Boot, Spring Cloud (Eureka, API Gateway), Node.js, Express
+- **Backend & Scripting:** Java, Spring Boot, Spring Cloud (Eureka, API Gateway), Node.js, Express, Python
 - **Mobile & Consola:** Android, Kotlin, Jetpack Compose, Corrutinas
 - **Datos & Infraestructura:** MySQL, Apache Kafka, Docker, Nginx, GitHub Actions
 
@@ -21,3 +21,10 @@
 - **[Ejercicios Python Duoc](https://github.com/Kaemeele/Ejercicios-Python-Duoc)** — Colección de ejercicios y casos de estudio en Python (estructuras de control, ciclos, validaciones y manejo de excepciones).
 - **[CoWorkHub](https://github.com/Kaemeele/CoWorkHub)** — Sistema en Kotlin para gestión de espacios de coworking (POO, corrutinas y pruebas unitarias).
 - **[SaludTotal](https://github.com/Kaemeele/SaludTotal)** — Sistema de gestión de boxes médicos en Kotlin (sealed class, POO y corrutinas).
+
+### 🐍 Ejercicios y Casos de Estudio en Python (Duoc UC)
+Repositorio: **[Ejercicios-Python-Duoc](https://github.com/Kaemeele/Ejercicios-Python-Duoc)**
+
+- **Sistemas de Gestión por Consola:** [Sistema Ventas Churrascos](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/sistema_ventas_churrascos.py) · [Sistema Lavandería VIP](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/sistema_lavanderia_vip.py) · [Sistema Ventas Verdulería](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/sistema_ventas_verduleria.py) · [Venta Entradas Cine](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/venta_entradas_cine.py) · [Venta Entradas Cine Validado](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/venta_entradas_cine_validado.py)
+- **Cálculo y Estadísticas:** [Calculadora Áreas Geométricas](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/calculadora_areas_geometricas.py) · [Estadísticas Edad y Género](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/estadisticas_edad_genero.py) · [Promedio Notas Curso](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/promedio_notas_curso.py) · [Promedio Notas Interactivo](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/promedio_notas_interactivo.py) · [Análisis Números Fijo](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/analisis_numeros_fijo.py) · [Análisis Números Interactivo](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/analisis_numeros_interactivo.py) · [Generador Números Pares](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/generador_numeros_pares.py)
+- **Fundamentos y Control de Flujo:** [Contador Secuencial](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/contador_secuencial.py) · [Validador Contraseña](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/validador_contrasena.py) · [Plantilla Menú Consola](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/plantilla_menu_consola.py) · [Manejo Excepciones División](https://github.com/Kaemeele/Ejercicios-Python-Duoc/blob/main/manejo_excepciones_division.py)
